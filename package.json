@@ -1,0 +1,15 @@
+{
+  "name": "practices4",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Uliana Boiko <ulianabojko39@gmail.com>",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "parcel": "^2.16.1"
+  }
+}
